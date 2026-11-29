@@ -3,3 +3,5 @@
 tests/studio-integration/node_modules
 tests/studio-integration/results.json
 tests/studio-integration/bounds-results.json
+__pycache__/
+*.pyc

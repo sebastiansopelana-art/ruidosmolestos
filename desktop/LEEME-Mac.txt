@@ -1,0 +1,46 @@
+MEGAHERTZ · BETA 5 · MAC INTEL / macOS MONTEREY 12.7.6
+
+INSTALAR
+1. Abrí el ZIP en tu Mac. Contiene MegaHertz.app y este archivo.
+2. Arrastrá MegaHertz.app a Aplicaciones.
+3. Abrí MegaHertz desde Aplicaciones.
+No necesitás instalar Node.js, Xcode ni herramientas de compilación.
+
+PRIMERA PRUEBA
+Cargá música con + MÚSICA y pulsá Reproducir. Revisá Configuración > Audio
+para elegir la salida de AIRE. La PREESCUCHA necesita otra salida distinta.
+El programa no inicia audio automáticamente al abrir.
+
+PUBLICIDAD
+Creá una tanda con nombre, días, horarios y avisos. PREPARAR TANDA Y HORARIOS
+prepara el borrador; GUARDAR Y CERRAR aplica los cambios.
+La biblioteca central vincula un aviso a varias tandas sin recargarlo.
+Las campañas tienen cliente, fechas, franja y días propios. REEMPLAZAR EN TODAS
+actualiza las próximas salidas del aviso, conservando el que ya está al aire.
+
+TRAER DATOS DE LA WEB O DEL PC
+Desde el equipo de origen: Configuración > Respaldos > Descargar respaldo completo.
+En el Mac: Respaldos > Restaurar respaldo. Aplicá con la emisión detenida.
+No hay sincronización automática entre equipos.
+
+DATOS Y ACTUALIZACIONES
+Tus audios y ajustes se guardan en:
+~/Library/Application Support/MegaHertz-Beta5
+Reemplazar la aplicación en Aplicaciones no elimina este perfil.
+Descargá un respaldo completo antes de actualizar o cambiar de equipo.
+La música y las tandas cargadas son locales. Clima y noticias requieren Internet.
+
+ALCANCE DE ESTA BETA
+Aplicación de escritorio, no es para iPhone/iPad ni incluye Redacción o el Estudio
+personal de Ruidos Molestos. Conserva la consola aprobada y no incluye el mixer
+experimental descartado. Es la misma base de la Beta 5 de Windows.
+
+La firma es local (ad hoc); no incluye certificado Developer ID ni notarización
+de Apple. Gatekeeper puede impedir la apertura. No se desactiva ninguna protección
+de macOS. Si aparece un bloqueo, conservá el mensaje exacto para completar la
+validación y distribución en Mac.
+
+Se verifican el archivo oficial del motor, el procesador Intel, la versión mínima
+de macOS, los archivos y los enlaces del paquete. La ejecución real en Monterey,
+las salidas físicas y la emisión sostenida todavía requieren prueba en tu Mac.
+La beta no se considera una versión final certificada para emisión desatendida.
